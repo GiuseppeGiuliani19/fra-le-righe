@@ -1,0 +1,12 @@
+# Versioni fissate: lo Space deve dare domani gli stessi risultati di oggi.
+# gradio e spaces li installa Hugging Face; torch dev'essere tra quelli ammessi da ZeroGPU.
+torch==2.13.0
+transformers==5.27.1
+accelerate==1.16.0
+sentence-transformers==6.3.0
+safetensors==0.8.0
+faiss-cpu==1.16.1
+emoji==2.16.0
+# servono al tokenizer di DeBERTa
+sentencepiece==0.2.3
+protobuf==7.37.1

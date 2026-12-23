@@ -1,0 +1,22 @@
+{
+  "Tono ingannevole": {
+    "negative": 156,
+    "neutral": 45,
+    "positive": 159
+  },
+  "Negativo": {
+    "negative": 6501,
+    "neutral": 470,
+    "positive": 36
+  },
+  "Da rileggere": {
+    "negative": 270,
+    "neutral": 159,
+    "positive": 388
+  },
+  "Positivo": {
+    "negative": 386,
+    "neutral": 827,
+    "positive": 871
+  }
+}

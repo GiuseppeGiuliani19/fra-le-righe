@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+# Scaricati o generati: si ricreano con i comandi del README
+data/
+artifacts/
+dist/
+.claude/
+.env

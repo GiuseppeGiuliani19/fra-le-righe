@@ -1,0 +1,62 @@
+{
+  "irony": {
+    "examples": {
+      "mode": "nearest",
+      "k": 4
+    },
+    "llm": "Qwen/Qwen3-4B-Instruct-2507",
+    "four_bit": true,
+    "thresholds": {
+      "roberta": 0.9299251675605773,
+      "deberta": 0.8333624541759487,
+      "twitter": 0.8953578233718872,
+      "knn": 0.5550187811123397,
+      "zero": 0.9999990577554062,
+      "random": 0.9999993213264996,
+      "rag": 0.9999999985610828,
+      "blend": 0.7617561590866848
+    },
+    "classifier": "deberta",
+    "blend_weight": 0.8,
+    "val_macro_f1": {
+      "roberta": 0.7158,
+      "deberta": 0.7474,
+      "twitter": 0.7263,
+      "knn": 0.6379,
+      "zero": 0.6527,
+      "random": 0.6501,
+      "rag": 0.6758,
+      "blend": 0.7537
+    }
+  },
+  "emotion": {
+    "examples": {
+      "mode": "nearest",
+      "k": 16
+    },
+    "llm": "Qwen/Qwen3-4B-Instruct-2507",
+    "four_bit": true,
+    "thresholds": {
+      "roberta": null,
+      "deberta": null,
+      "twitter": null,
+      "knn": null,
+      "zero": null,
+      "random": null,
+      "rag": null,
+      "blend": null
+    },
+    "classifier": "deberta",
+    "blend_weight": 0.6,
+    "val_macro_f1": {
+      "roberta": 0.7571,
+      "deberta": 0.7764,
+      "twitter": 0.7715,
+      "knn": 0.6127,
+      "zero": 0.7493,
+      "random": 0.7105,
+      "rag": 0.7661,
+      "blend": 0.784
+    }
+  }
+}
