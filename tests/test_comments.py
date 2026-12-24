@@ -53,6 +53,12 @@ def test_csv_refuses_other_files_and_big_ones(tmp_path, monkeypatch):
         from_csv(write(tmp_path, "commento\nciao\n"))
 
 
+def test_csv_already_cleaned_up_is_explained(tmp_path):
+    # L'app cancella i file caricati dopo mezz'ora, anche se la pagina è ancora aperta.
+    with pytest.raises(InvalidComments, match="caricalo di nuovo"):
+        from_csv(tmp_path / "sparito.csv")
+
+
 def test_export_neutralises_formulas(tmp_path):
     path = tmp_path / "out.csv"
     to_csv(["Commento", "Ironia"], [['=HYPERLINK("http://x")', 0.5], [" @SUM(A1)", 1]], path)

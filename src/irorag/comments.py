@@ -43,6 +43,8 @@ def from_csv(path: str | Path) -> list[str]:
     path = Path(path)
     if path.suffix.lower() != ".csv":
         raise InvalidComments("Carica un file CSV.")
+    if not path.exists():
+        raise InvalidComments("Il file caricato è già stato cancellato: caricalo di nuovo.")
     if path.stat().st_size > MAX_FILE_BYTES:
         raise InvalidComments("Il file supera 1 MB: dividilo in più parti.")
     content = _decode(path.read_bytes())
