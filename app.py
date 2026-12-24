@@ -285,10 +285,11 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--llm", default=LLM_MODEL)
     parser.add_argument("--share", action="store_true", help="link pubblico temporaneo (Colab)")
+    parser.add_argument("--open", action="store_true", help="apre anche il browser")
     args = parser.parse_args()
     prepare_app()
     reader = CommentReader(LLM(args.llm, four_bit=False if ON_SPACES else None))
-    build().launch(share=args.share, **LAUNCH)
+    build().launch(share=args.share, inbrowser=args.open, **LAUNCH)
 
 
 if __name__ == "__main__":

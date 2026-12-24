@@ -127,7 +127,8 @@ Al primo avvio l'app scarica i dati, i
 [classificatori già addestrati](https://huggingface.co/Giuseppe22/fra-le-righe) (0,7 GB) e l'LLM
 (circa 8 GB), poi costruisce gli indici. Su Windows installa prima
 [PyTorch con CUDA](https://pytorch.org/get-started/locally/), perché `pip` da solo prende la
-versione senza GPU.
+versione senza GPU. Se installi tutto in un ambiente chiamato `.venv`, dentro la cartella del
+progetto, poi basta un doppio clic su `Avvia Fra le righe.cmd`.
 
 Per rifare tutto da zero:
 

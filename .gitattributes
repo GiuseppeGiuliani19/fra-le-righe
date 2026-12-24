@@ -1,0 +1,2 @@
+# I file .cmd vogliono i fine riga di Windows anche in chi scarica lo ZIP
+*.cmd text eol=crlf
