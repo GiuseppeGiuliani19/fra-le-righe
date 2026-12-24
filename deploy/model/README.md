@@ -11,10 +11,9 @@ tags:
 
 # Fra le righe: classificatori di ironia ed emozioni
 
-I due classificatori usati dall'app
-[Fra le righe](https://huggingface.co/spaces/REPO_HUGGING_FACE), che legge i commenti dei
-clienti tenendo conto dell'ironia. Codice, confronti e limiti sono
-[su GitHub](https://github.com/GiuseppeGiuliani19/fra-le-righe).
+I due classificatori usati da
+[Fra le righe](https://github.com/GiuseppeGiuliani19/fra-le-righe), un'app che legge i commenti dei
+clienti tenendo conto dell'ironia. Codice, confronti e limiti sono su GitHub.
 
 | File | Compito | Classi |
 |---|---|---|
@@ -36,7 +35,7 @@ from huggingface_hub import hf_hub_download
 from irorag.classifier import Classifier
 from irorag.tasks import IRONY
 
-path = hf_hub_download("REPO_HUGGING_FACE", "irony_deberta.safetensors")
+path = hf_hub_download("Giuseppe22/fra-le-righe", "irony_deberta.safetensors")
 classifier = Classifier(IRONY, "deberta", Path(path))
 classifier.probabilities(["Wow, third delay this week. You guys are really spoiling me"])
 ```

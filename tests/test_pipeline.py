@@ -1,18 +1,22 @@
 import json
 
-import pytest
-
 from irorag import experiments, pipeline
 from irorag.tasks import TASKS
 
 
-def test_missing_classifiers_say_which_command_creates_them(tmp_path, monkeypatch):
+def test_only_missing_classifiers_are_downloaded(tmp_path, monkeypatch):
     chosen = {name: {"classifier": "deberta"} for name in TASKS}
     (tmp_path / "selection.json").write_text(json.dumps(chosen), "utf-8")
     monkeypatch.setattr(experiments, "RESULTS", tmp_path)
     monkeypatch.setattr(pipeline, "ARTIFACTS", tmp_path)
-    monkeypatch.setattr(pipeline, "CLASSIFIERS_REPO", None)
+    downloaded = []
+    monkeypatch.setattr(
+        pipeline, "hf_hub_download", lambda repo, name, local_dir: downloaded.append((repo, name))
+    )
     for task in TASKS.values():
         pipeline.index_folder(task).mkdir(parents=True)
-    with pytest.raises(FileNotFoundError, match="irorag train --base deberta"):
-        pipeline.prepare_app()
+    ready = pipeline.classifier_path(TASKS["irony"], "deberta")
+    ready.parent.mkdir()
+    ready.touch()
+    pipeline.prepare_app()
+    assert downloaded == [(pipeline.CLASSIFIERS_REPO, "emotion_deberta.safetensors")]

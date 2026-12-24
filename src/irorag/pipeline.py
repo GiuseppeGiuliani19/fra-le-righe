@@ -13,8 +13,8 @@ from .index import Embedder, Example, ExampleIndex
 from .tasks import TASKS, Task
 
 ARTIFACTS = Path("artifacts")
-# "utente/nome" su Hugging Face con i pesi già addestrati; None finché non sono pubblicati.
-CLASSIFIERS_REPO: str | None = None
+# I pesi già addestrati, su Hugging Face.
+CLASSIFIERS_REPO = "Giuseppe22/fra-le-righe"
 DEFAULT_EXAMPLES = {"mode": "nearest", "k": 8}
 
 
@@ -42,12 +42,8 @@ def prepare_app() -> None:
             build_index(task, embedder)
     for name, chosen in read_selection().items():
         path = classifier_path(TASKS[name], chosen["classifier"])
-        if path.exists():
-            continue
-        if CLASSIFIERS_REPO is None:
-            command = f"irorag train --base {chosen['classifier']}"
-            raise FileNotFoundError(f"Manca il classificatore {path}: lancia prima `{command}`")
-        hf_hub_download(CLASSIFIERS_REPO, path.name, local_dir=path.parent)
+        if not path.exists():
+            hf_hub_download(CLASSIFIERS_REPO, path.name, local_dir=path.parent)
 
 
 @dataclass(frozen=True)

@@ -120,13 +120,14 @@ provato su una RTX 3050 da 4 GB.
 git clone https://github.com/GiuseppeGiuliani19/fra-le-righe
 cd fra-le-righe
 pip install -e ".[demo]"
-irorag train --base deberta     # solo la prima volta: 25 minuti sulla RTX 3050
 python app.py
 ```
 
-Al primo avvio l'app scarica i dati e l'LLM (circa 8 GB) e costruisce gli indici. Su Windows
-installa prima [PyTorch con CUDA](https://pytorch.org/get-started/locally/), perché `pip` da solo
-prende la versione senza GPU.
+Al primo avvio l'app scarica i dati, i
+[classificatori già addestrati](https://huggingface.co/Giuseppe22/fra-le-righe) (0,7 GB) e l'LLM
+(circa 8 GB), poi costruisce gli indici. Su Windows installa prima
+[PyTorch con CUDA](https://pytorch.org/get-started/locally/), perché `pip` da solo prende la
+versione senza GPU.
 
 Per rifare tutto da zero:
 
