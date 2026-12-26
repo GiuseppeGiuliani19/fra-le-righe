@@ -1,4 +1,4 @@
-"""Fra le righe: legge i commenti dei clienti senza farsi ingannare dall'ironia.
+"""Customer Feedback Analyzer: legge i commenti dei clienti senza farsi ingannare dall'ironia.
 
 In locale: python app.py. Su Hugging Face Spaces parte da sola con la GPU condivisa (ZeroGPU).
 """
@@ -203,11 +203,11 @@ LIMITS = """
 
 def build() -> gr.Blocks:
     with gr.Blocks(
-        title="Fra le righe", delete_cache=(1800, 1800), analytics_enabled=False
+        title="Customer Feedback Analyzer", delete_cache=(1800, 1800), analytics_enabled=False
     ) as demo:
         readings, selected = gr.State([]), gr.State(None)
         gr.Markdown(
-            "# Fra le righe\n"
+            "# Customer Feedback Analyzer\n"
             "Legge i commenti dei clienti e segnala quelli che sembrano complimenti ma sono "
             "ironici. Per ognuno puoi chiedere perché. Commenti in inglese.",
             elem_id="intro",

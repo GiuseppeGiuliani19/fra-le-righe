@@ -1,5 +1,5 @@
 @echo off
-title Fra le righe
+title Customer Feedback Analyzer
 cd /d "%~dp0"
 set PYTHONUTF8=1
 if not exist ".venv\Scripts\python.exe" (

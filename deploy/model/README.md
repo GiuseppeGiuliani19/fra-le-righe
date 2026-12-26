@@ -9,11 +9,11 @@ tags:
   - emotion-recognition
 ---
 
-# Fra le righe: classificatori di ironia ed emozioni
+# Customer Feedback Analyzer: classificatori di ironia ed emozioni
 
 I due classificatori usati da
-[Fra le righe](https://github.com/GiuseppeGiuliani19/fra-le-righe), un'app che legge i commenti dei
-clienti tenendo conto dell'ironia. Codice, confronti e limiti sono su GitHub.
+[Customer Feedback Analyzer](https://github.com/GiuseppeGiuliani19/fra-le-righe), un'app che legge i
+commenti dei clienti tenendo conto dell'ironia. Codice, confronti e limiti sono su GitHub.
 
 | File | Compito | Classi |
 |---|---|---|

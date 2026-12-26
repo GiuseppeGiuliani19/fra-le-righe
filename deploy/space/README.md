@@ -1,5 +1,5 @@
 ---
-title: Fra le righe
+title: Customer Feedback Analyzer
 emoji: 💬
 colorFrom: green
 colorTo: gray

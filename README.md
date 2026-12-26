@@ -1,12 +1,12 @@
-# Fra le righe
+# Customer Feedback Analyzer
 
 > *"Wow, third delay this week. You guys are really spoiling me"*
 
-Per un classificatore di emozioni questo cliente è contento. **Fra le righe** legge i commenti dei
-clienti in inglese, segnala quelli che sembrano complimenti ma potrebbero essere ironici e spiega
-perché.
+Per un classificatore di emozioni questo cliente è contento. **Customer Feedback Analyzer** legge i
+commenti dei clienti in inglese, segnala quelli che sembrano complimenti ma potrebbero essere
+ironici e spiega perché.
 
-**[Prova l'app e rifai gli esperimenti su Colab](https://colab.research.google.com/github/GiuseppeGiuliani19/fra-le-righe/blob/main/notebooks/fra_le_righe.ipynb)**
+**[Prova l'app e rifai gli esperimenti su Colab](https://colab.research.google.com/github/GiuseppeGiuliani19/fra-le-righe/blob/main/notebooks/customer_feedback_analyzer.ipynb)**
 
 ![L'app con otto commenti di esempio: tre sono segnalati come "Tono ingannevole" e per uno c'è la spiegazione](docs/app.jpg)
 
@@ -128,7 +128,7 @@ Al primo avvio l'app scarica i dati, i
 (circa 8 GB), poi costruisce gli indici. Su Windows installa prima
 [PyTorch con CUDA](https://pytorch.org/get-started/locally/), perché `pip` da solo prende la
 versione senza GPU. Se installi tutto in un ambiente chiamato `.venv`, dentro la cartella del
-progetto, poi basta un doppio clic su `Avvia Fra le righe.cmd`.
+progetto, poi basta un doppio clic su `Avvia Customer Feedback Analyzer.cmd`.
 
 Per rifare tutto da zero:
 
