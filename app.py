@@ -192,7 +192,7 @@ LIMITS = """
 - **È un aiuto per decidere cosa leggere prima, non un giudizio.** Su 10.268 tweet veri di clienti,
   tra quelli segnalati come "Tono ingannevole" meno della metà (43%) era davvero negativa. "Negativo"
   invece era giusto nel 93% dei casi. Misure e codice sono nel
-  [progetto su GitHub](https://github.com/GiuseppeGiuliani19/fra-le-righe).
+  [progetto su GitHub](https://github.com/GiuseppeGiuliani19/customer-feedback-analyzer).
 - **Non esiste l'emozione "neutra".** Una semplice domanda può finire tra i positivi o i negativi.
 - **La spiegazione è scritta dopo la decisione.** È una motivazione plausibile, non la prova di come
   il modello ha ragionato.

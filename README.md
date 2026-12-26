@@ -6,7 +6,7 @@ Per un classificatore di emozioni questo cliente è contento. **Customer Feedbac
 commenti dei clienti in inglese, segnala quelli che sembrano complimenti ma potrebbero essere
 ironici e spiega perché.
 
-**[Prova l'app e rifai gli esperimenti su Colab](https://colab.research.google.com/github/GiuseppeGiuliani19/fra-le-righe/blob/main/notebooks/customer_feedback_analyzer.ipynb)**
+**[Prova l'app e rifai gli esperimenti su Colab](https://colab.research.google.com/github/GiuseppeGiuliani19/customer-feedback-analyzer/blob/main/notebooks/customer_feedback_analyzer.ipynb)**
 
 ![L'app con otto commenti di esempio: tre sono segnalati come "Tono ingannevole" e per uno c'è la spiegazione](docs/app.jpg)
 
@@ -117,8 +117,8 @@ Serve una GPU NVIDIA. Con meno di 10 GB di memoria video l'LLM viene caricato a 
 provato su una RTX 3050 da 4 GB.
 
 ```
-git clone https://github.com/GiuseppeGiuliani19/fra-le-righe
-cd fra-le-righe
+git clone https://github.com/GiuseppeGiuliani19/customer-feedback-analyzer
+cd customer-feedback-analyzer
 pip install -e ".[demo]"
 python app.py
 ```

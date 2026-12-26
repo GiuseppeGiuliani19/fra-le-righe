@@ -23,4 +23,4 @@ preload_from_hub:
 Legge i commenti dei clienti in inglese e segnala quelli che sembrano complimenti ma sono ironici.
 Per ogni commento recupera tweet simili già etichettati e un modello linguistico scrive perché.
 
-Codice, misure e limiti: https://github.com/GiuseppeGiuliani19/fra-le-righe
+Codice, misure e limiti: https://github.com/GiuseppeGiuliani19/customer-feedback-analyzer

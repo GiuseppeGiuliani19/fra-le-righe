@@ -12,7 +12,7 @@ tags:
 # Customer Feedback Analyzer: classificatori di ironia ed emozioni
 
 I due classificatori usati da
-[Customer Feedback Analyzer](https://github.com/GiuseppeGiuliani19/fra-le-righe), un'app che legge i
+[Customer Feedback Analyzer](https://github.com/GiuseppeGiuliani19/customer-feedback-analyzer), un'app che legge i
 commenti dei clienti tenendo conto dell'ironia. Codice, confronti e limiti sono su GitHub.
 
 | File | Compito | Classi |
