@@ -14,7 +14,7 @@ from .tasks import TASKS, Task
 
 ARTIFACTS = Path("artifacts")
 # I pesi già addestrati, su Hugging Face.
-CLASSIFIERS_REPO = "Giuseppe22/fra-le-righe"
+CLASSIFIERS_REPO = "Giuseppe22/customer-feedback-analyzer"
 DEFAULT_EXAMPLES = {"mode": "nearest", "k": 8}
 
 

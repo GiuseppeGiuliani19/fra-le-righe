@@ -35,7 +35,7 @@ from huggingface_hub import hf_hub_download
 from irorag.classifier import Classifier
 from irorag.tasks import IRONY
 
-path = hf_hub_download("Giuseppe22/fra-le-righe", "irony_deberta.safetensors")
+path = hf_hub_download("Giuseppe22/customer-feedback-analyzer", "irony_deberta.safetensors")
 classifier = Classifier(IRONY, "deberta", Path(path))
 classifier.probabilities(["Wow, third delay this week. You guys are really spoiling me"])
 ```
